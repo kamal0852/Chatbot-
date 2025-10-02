@@ -1,0 +1,19 @@
+version: "3.1"
+
+stories:
+  - story: greeting path
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  - story: medical help path
+    steps:
+      - intent: medical_help
+      - action: utter_ask_symptoms
+      - intent: describe_symptoms
+      - action: utter_general_advice
+
+  - story: emergency path
+    steps:
+      - intent: emergency
+      - action: utter_emergency_response

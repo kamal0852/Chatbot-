@@ -1,0 +1,69 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - bot_challenge
+  - medical_help
+  - describe_symptoms
+  - emergency
+
+entities:
+  - symptom
+  - body_part
+  - severity
+  - duration
+
+slots:
+  current_symptom:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: symptom
+  symptom_severity:
+    type: categorical
+    values:
+      - mild
+      - moderate
+      - severe
+    mappings:
+      - type: from_entity
+        entity: severity
+  symptom_duration:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: duration
+  triage_level:
+    type: categorical
+    values:
+      - self_care
+      - gp_appointment
+      - urgent_care
+      - emergency
+    mappings:
+      - type: custom
+
+responses:
+  utter_greet:
+    - text: "Hello! I'm your healthcare assistant. I can help you assess your symptoms and book an appointment. Would you like to start?"
+
+  utter_goodbye:
+    - text: "Goodbye! Take care."
+
+  utter_iamabot:
+    - text: "I am an AI healthcare assistant. I'm here to help with symptom assessment and appointment scheduling."
+
+  utter_ask_symptoms:
+    - text: "Please describe your symptoms. What are you feeling?"
+
+  utter_emergency_response:
+    - text: "This sounds serious! Please call emergency services immediately at 999 or 911!"
+
+  utter_general_advice:
+    - text: "I recommend resting and drinking water. If symptoms worsen, contact a doctor."
+
+actions:
+  - action_perform_triage

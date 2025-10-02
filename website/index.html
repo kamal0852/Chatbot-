@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare Chatbot</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f0f8ff;
+        }
+        .chat-container {
+            border: 2px solid #4CAF50;
+            border-radius: 10px;
+            height: 400px;
+            overflow-y: auto;
+            padding: 15px;
+            margin-bottom: 15px;
+            background-color: white;
+        }
+        .user-msg {
+            text-align: right;
+            color: #0066cc;
+            margin: 10px 0;
+        }
+        .bot-msg {
+            text-align: left;
+            color: #228B22;
+            margin: 10px 0;
+        }
+        input {
+            width: 70%;
+            padding: 10px;
+            font-size: 16px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        h1 {
+            color: #228B22;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>🏥 Healthcare Assistant Chatbot</h1>
+    <div id="chat-container" class="chat-container"></div>
+    <input type="text" id="user-input" placeholder="Type your medical question or symptom here...">
+    <button onclick="sendMessage()">Send Message</button>
+
+    <script>
+        function addMessage(sender, text) {
+            const chatContainer = document.getElementById('chat-container');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = sender + '-msg';
+            messageDiv.innerHTML = '<strong>' + sender + ':</strong> ' + text;
+            chatContainer.appendChild(messageDiv);
+            chatContainer.scrollTop = chatContainer.scrollHeight;
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('user-input');
+            const message = input.value.trim();
+            
+            if (message === '') return;
+            
+            addMessage('You', message);
+            input.value = '';
+            
+            // Simple healthcare responses
+            let response = '';
+            const lowerMessage = message.toLowerCase();
+            
+            if (lowerMessage.includes('emergency') || lowerMessage.includes('911') || lowerMessage.includes('999') || 
+                lowerMessage.includes('ambulance') || lowerMessage.includes('can\'t breathe') || lowerMessage.includes('chest pain')) {
+                response = '🚨 EMERGENCY: This sounds serious! Please call emergency services at 999 or 911 immediately!';
+            } else if (lowerMessage.includes('hello') || lowerMessage.includes('hi') || lowerMessage.includes('hey')) {
+                response = 'Hello! I am a healthcare assistant. Please describe your symptoms or medical concern.';
+            } else if (lowerMessage.includes('symptom') || lowerMessage.includes('hurt') || lowerMessage.includes('pain') || 
+                       lowerMessage.includes('fever') || lowerMessage.includes('headache') || lowerMessage.includes('dizzy') ||
+                       lowerMessage.includes('nausea') || lowerMessage.includes('cough')) {
+                response = 'I understand you have symptoms. Please rest and drink water. If symptoms are severe or worsen, contact a healthcare professional.';
+            } else if (lowerMessage.includes('bye') || lowerMessage.includes('goodbye')) {
+                response = 'Thank you for using our healthcare assistant. Please seek professional medical help if needed. Get well soon!';
+            } else {
+                response = 'I am here to help with healthcare questions. Please describe your symptoms or medical concerns.';
+            }
+            
+            // Simulate typing delay
+            setTimeout(() => {
+                addMessage('Healthcare Bot', response);
+            }, 1000);
+        }
+
+        // Press Enter to send message
+        document.getElementById('user-input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+
+        // Welcome message
+        setTimeout(() => {
+            addMessage('Healthcare Bot', 'Welcome! I am your healthcare assistant. How can I help you today?');
+        }, 500);
+    </script>
+</body>
+</html>

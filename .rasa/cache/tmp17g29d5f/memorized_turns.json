@@ -1,0 +1,13 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taS2NhYA6dwbhQ==": "utter_greet",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taSWgBmlJSWpRfEQpbhMiAUAQvc0lw==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohNzUlMzkxJz4jNaegtjYWALPZHkU=": "utter_ask_symptoms",
+    "eJyFjFEKgCAMQK/iATqBV4kYwwZJboqbQYh3T6j//t6Dx1v7WFwvlS7AYDGLd/0FEGTy7pMU1Uhm25TqbKJMNe+Y9hgwwUGpjJ9VM6MKqCfozcUy699vewAAZz0q": "action_listen",
+    "eJyljssJwzAQRFtRAa5ArYSwKNJAluiHdmUIQr1HYIOPPuQ2D4Y38xhzM6M27OS8csnWjCNQdgnWnBBZFHl1u6CtDueFak1CYO8ivRHrvFF1VTRy8iH5pqolyX++m2sB4hu/cK3N5w/mgVwT": "utter_general_advice",
+    "eJyljlEKwyAQRK/iAXICr1LCYnVol6qR3U2gSO5eoYF+JtC/GRjevFvfJ9ebYKMQjZfqXf8GqqHAu6NkVkMd21UhY8N1VPOuIHEMmZ7IbT9BrWYQCvoifZdmS9H/eCdqCRqF7/i9XfJ7oEKGQUgbR1zCzh/iy33M": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohNTe1KD01L7mytjYWAFuLHS0=": "utter_emergency_response",
+    "eJyFjFEKgCAQBa+yB+gEXiVCRB4h5Ca7axDi3ROKPutvBoaZW5+oFcHhQ7S0s6N2g+eQ4eiRLamBR1sVMprEQ80RMmQFx7P/fKoZxL+5F2jZWfG5XC4LKz1d": "action_listen"
+  }
+}

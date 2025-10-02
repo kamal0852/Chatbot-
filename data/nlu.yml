@@ -1,0 +1,52 @@
+version: "3.1"
+
+nlu:
+  - intent: greet
+    examples: |
+      - hello
+      - hi
+      - good morning
+
+  - intent: medical_help
+    examples: |
+      - I need medical help
+      - I'm not feeling well
+      - I have symptoms
+      - I feel sick
+
+  - intent: describe_symptoms
+    examples: |
+      - I have a headache
+      - My stomach hurts
+      - I have chest pain
+      - I feel dizzy
+
+  - intent: emergency
+    examples: |
+      - emergency
+      - help me
+      - call ambulance
+      - I can't breathe
+
+  - intent: goodbye
+    examples: |
+      - bye
+      - goodbye
+      - see you
+
+  - intent: affirm
+    examples: |
+      - yes
+      - yeah
+      - sure
+
+  - intent: deny
+    examples: |
+      - no
+      - nope
+      - not now
+
+  - intent: bot_challenge
+    examples: |
+      - are you a bot?
+      - who are you?
